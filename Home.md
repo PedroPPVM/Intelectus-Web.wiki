@@ -1,0 +1,1 @@
+https://www.figma.com/design/3IcKKKXnGkvmjT6PitEiJ7/Leitura-de-Revista?node-id=0-1&p=f&t=zRFNJXH7O1o3s49F-0
