@@ -1,0 +1,1 @@
+https://revistas.inpi.gov.br/rpi/
